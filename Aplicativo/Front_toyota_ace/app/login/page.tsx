@@ -2,6 +2,7 @@
 
 import { useRouter } from 'next/navigation'
 import { useState } from "react"
+import Logo from '@/app/assets/image/image/logoT.png'
 
 export default function Login() {
   const router = useRouter()
@@ -38,11 +39,12 @@ export default function Login() {
     <div className="w-full min-h-screen bg-[url('https://mir-s3-cdn-cf.behance.net/project_modules/fs/c84ab249239255.56085275bc31a.png')] bg-center bg-cover flex flex-col items-center justify-center p-4">
       
       <h1 className="text-white text-4xl font-bold mb-6 flex items-center gap-3">
+ 
   <img 
-    src="https://www.citypng.com/public/uploads/preview/hd-toyota-logo-emblem-transparent-png-7017516947726323ivxwwcgjw.png" 
-    className="w-10 h-10"
-    alt="logo"
-  />
+  src={Logo.src}
+  alt="Logo"
+  className="w-10 h-10"
+/>
   TOYOTA ACE
 </h1>
 
